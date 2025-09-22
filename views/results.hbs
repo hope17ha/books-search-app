@@ -1,0 +1,20 @@
+<h1>Results</h1>
+
+
+  <div class="container">
+    {{#each books}}
+    <div class="results">
+    <h4>{{this.title}}</h4>
+    <p>Author: {{#if this.authors}} {{this.authors.[0]}} {{else}} 'Unknown' {{/if}}</p>
+    <p>Description: {{this.description}}</p>
+    <p>Page count: {{this.pageCount}}</p>
+    {{#if this.image}}
+    <img src="{{this.image}}">
+    {{/if}}
+    <p><a href="{{this.link}}" target="_blank">More info</a></p>
+    </div>
+    {{/each}}
+ </div>  
+
+
+  <a href="/">← Back to search</a>
